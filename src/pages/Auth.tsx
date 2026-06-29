@@ -389,7 +389,7 @@ export default function Auth() {
             <form onSubmit={handleSignIn} className="space-y-4">
               <div className="space-y-2">
                 <p className="text-sm font-medium text-center">
-                  Demo login
+                  CV Sense Demo
                 </p>
                 <div className="grid gap-2">
                   {ADMIN_DEMO_USERS.map((demoUser) => {

@@ -52,7 +52,7 @@ export type SimpleCardProps = {
   hideItemDivider?: boolean;
 };
 
-// Fancy bordered card (emerald gradient or bg image), used for sections that should match Beckett Stone style
+// Fancy bordered card (emerald gradient or bg image), used for sections that should match CV Sense style
 export const SimpleCard = ({
   title,
   items,

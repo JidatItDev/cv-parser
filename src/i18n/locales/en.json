@@ -1,8 +1,8 @@
 {
   "auth": {
-    "title": "Recruiting System",
-    "loginSubtitle": "Sign in to your account",
-    "signupSubtitle": "Create your account with your invitation",
+    "title": "CV Sense",
+    "loginSubtitle": "Sign in to CV Sense",
+    "signupSubtitle": "Create your CV Sense account with your invitation",
     "email": "Email",
     "password": "Password",
     "fullName": "Full Name",
@@ -898,7 +898,7 @@
     "deleted": "Status deleted",
     "deletedDesc": "The status has been removed.",
     "updated": "Status updated",
-    "updatedDesc": "The status has been successfully renamed and updated across the CRM.",
+    "updatedDesc": "The status has been successfully renamed and updated across CV Sense.",
     "reordered": "Order updated"
   },
   "cvConfigurator": {
@@ -1530,7 +1530,7 @@
     "fromCacheDesc": "Results loaded from cache (no API credits used)",
     "cacheMinutesAgo": "a few minutes ago",
     "cacheHoursAgo": "{{hours}}h ago",
-    "alreadyInCrm": "Already in CRM",
+    "alreadyInCrm": "Already in CV Sense",
     "commuteExceeded": "Commute exceeded",
     "radiusSearch": "40km radius"
   }

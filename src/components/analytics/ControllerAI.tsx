@@ -143,7 +143,7 @@ export function ControllerAI({ onQueryComplete }: ControllerAIProps) {
               Controller & Business Intelligence
             </CardTitle>
             <CardDescription>
-              KI-gestütztes Controlling für Beckett Stone. Analysiert alle CRM-Aktivitäten und gibt branchenspezifische Empfehlungen.
+              KI-gestütztes Controlling für CV Sense. Analysiert alle Aktivitäten und gibt branchenspezifische Empfehlungen.
             </CardDescription>
           </div>
           {messages.length > 0 && (
@@ -178,7 +178,7 @@ export function ControllerAI({ onQueryComplete }: ControllerAIProps) {
               <div className="text-center text-muted-foreground py-8">
                 <Bot className="h-12 w-12 mx-auto mb-3 opacity-50" />
                 <p className="text-sm">
-                  Stellen Sie eine Frage zum CRM oder wählen Sie einen Quick-Prompt oben.
+                  Stellen Sie eine Frage zu CV Sense oder wählen Sie einen Quick-Prompt oben.
                 </p>
               </div>
             ) : (

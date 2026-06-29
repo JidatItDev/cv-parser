@@ -1,5 +1,5 @@
 /**
- * AI-powered headshot extraction using Lovable AI image editing
+ * AI-powered headshot extraction for CV Sense
  * The AI directly extracts and returns the headshot image,
  * bypassing coordinate calculations for much better accuracy
  */

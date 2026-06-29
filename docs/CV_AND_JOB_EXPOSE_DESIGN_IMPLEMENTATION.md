@@ -56,7 +56,7 @@ We exported and integrated the following from your Illustrator designs so the ap
   - Signature Achievements
   - Education
   - Further Education & Courses
-  - Beckett Stone Insight notes
+  - CV Sense Insight notes
   - Premium Zertifizierung / Seal
 - **Decorative assets** – e.g. teal/mountain overlay, side graphics, accents.
 

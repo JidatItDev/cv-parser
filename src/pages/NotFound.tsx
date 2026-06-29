@@ -13,6 +13,7 @@ const NotFound = () => {
       <div className="text-center">
         <h1 className="mb-4 text-4xl font-bold text-foreground">404</h1>
         <p className="mb-4 text-xl text-muted-foreground">Oops! Seite nicht gefunden</p>
+        <p className="mb-4 text-sm text-muted-foreground">CV Sense</p>
         <a href="/" className="text-primary hover:text-primary-light underline">
           Zurück zum Dashboard
         </a>

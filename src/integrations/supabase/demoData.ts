@@ -1,9 +1,5 @@
 // ============================================================
-// DEMO MODE SEED DATA
-// ------------------------------------------------------------
-// This project runs as a fully client-side demo. There is no
-// Supabase backend. All data lives in localStorage and is
-// seeded from the JSON-like structures below.
+// CV Sense — Demo data store (client-side, no backend)
 // ============================================================
 
 export type DemoRole = "admin" | "manager" | "user" | "viewer" | "candidate";

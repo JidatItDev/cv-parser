@@ -669,7 +669,7 @@ Publikationen & Engagement"
               );
             })()}
 
-            {/* Beckett Stone Insight Notes - only show when there are insight notes or values */}
+            {/* CV Sense Insight Notes - only show when there are insight notes or values */}
             {(() => {
               const rawNotes = candidate.insights_notes ?? "";
               const notesStr =
@@ -705,7 +705,7 @@ Publikationen & Engagement"
   }}
 >
                   <h3 className="text-lg font-semibold uppercase tracking-widest text-[#4ebe9d]">
-                    Beckett Stone Insights
+                    CV Sense Insights
                   </h3>
 
                   <h2 className="mt-1 text-sm  text-white">
@@ -769,7 +769,7 @@ Publikationen & Engagement"
                   </h3>
 
                   <h2 className="mt-1 text-sm  text-white">
-                    Dieses Profil wurde von Beckett Stone professionell geprüft
+                    Dieses Profil wurde von CV Sense professionell geprüft
                     und validiert.
                   </h2>
 
@@ -782,12 +782,12 @@ Publikationen & Engagement"
                 </div>
               </div>
             )}
-            {/* Beckett Stone Seal of Quality */}
+            {/* CV Sense Seal of Quality */}
             {/* <BorderedCard
-              title="Beckett Stone Seal of Quality"
+              title="CV Sense Seal of Quality"
               titleStyle="text-[#68ffbb]"
               subtitle=""
-              description="This profile has been professionally screened and validated by Beckett Stone."
+              description="This profile has been professionally screened and validated by CV Sense."
               becketDescription="optional validations"
               validations={
                 toLines(candidate.candidate_values) || [
@@ -1084,7 +1084,7 @@ Publikationen & Engagement"
                     </h3>
 
                     <h2 className="mt-1 text-sm  text-white">
-                      Dieses Profil wurde von Beckett Stone professionell
+                      Dieses Profil wurde von CV Sense professionell
                       geprüft und validiert.
                     </h2>
 

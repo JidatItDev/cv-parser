@@ -37,6 +37,11 @@ import { Separator } from "@/components/ui/separator";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { useLanguage } from "@/hooks/useLanguage";
 import { useUserRole, UserRole } from "@/hooks/useUserRole";
+import {
+  BRAND_STORAGE_KEYS,
+  getStoredBrandTitle,
+  getStoredBrandSubtitle,
+} from "@/config/branding";
 import { supabase } from "@/integrations/supabase/client";
 import { startOfDay, isSameDay, isBefore } from "date-fns";
 
@@ -237,13 +242,13 @@ export function AppSidebar() {
   // Editable branding state
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [isEditingSubtitle, setIsEditingSubtitle] = useState(false);
-  const [brandTitle, setBrandTitle] = useState(() => localStorage.getItem('crm_brand_title') || 'Headhunter CRM');
-  const [brandSubtitle, setBrandSubtitle] = useState(() => localStorage.getItem('crm_brand_subtitle') || 'Professional ATS');
+  const [brandTitle, setBrandTitle] = useState(() => getStoredBrandTitle());
+  const [brandSubtitle, setBrandSubtitle] = useState(() => getStoredBrandSubtitle());
   const [editTitle, setEditTitle] = useState(brandTitle);
   const [editSubtitle, setEditSubtitle] = useState(brandSubtitle);
 
-  const handleTitleSave = () => { setBrandTitle(editTitle); localStorage.setItem('crm_brand_title', editTitle); setIsEditingTitle(false); };
-  const handleSubtitleSave = () => { setBrandSubtitle(editSubtitle); localStorage.setItem('crm_brand_subtitle', editSubtitle); setIsEditingSubtitle(false); };
+  const handleTitleSave = () => { setBrandTitle(editTitle); localStorage.setItem(BRAND_STORAGE_KEYS.title, editTitle); setIsEditingTitle(false); };
+  const handleSubtitleSave = () => { setBrandSubtitle(editSubtitle); localStorage.setItem(BRAND_STORAGE_KEYS.subtitle, editSubtitle); setIsEditingSubtitle(false); };
   const handleTitleKeyDown = (e: React.KeyboardEvent) => { if (e.key === 'Enter') handleTitleSave(); if (e.key === 'Escape') { setEditTitle(brandTitle); setIsEditingTitle(false); } };
   const handleSubtitleKeyDown = (e: React.KeyboardEvent) => { if (e.key === 'Enter') handleSubtitleSave(); if (e.key === 'Escape') { setEditSubtitle(brandSubtitle); setIsEditingSubtitle(false); } };
   

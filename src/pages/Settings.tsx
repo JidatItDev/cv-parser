@@ -112,12 +112,12 @@ export default function Settings() {
 
   // Company State
   const [companyData, setCompanyData] = useState({
-    name: "BeckettStone",
+    name: "CV Sense",
     industry: "Recruitment Consulting",
-    website: "https://beckettstone.ch",
+    website: "https://cvsense.app",
     address: "Musterstrasse 123, 8000 Zürich",
     phone: "+41 44 123 45 67",
-    email: "info@beckettstone.ch",
+    email: "info@cvsense.app",
   });
 
   // Pipeline States
@@ -144,7 +144,7 @@ export default function Settings() {
 
   // Email & Notification Settings
   const [emailSettings, setEmailSettings] = useState({
-    signature: "Best regards\nYour Recruiting Team\nBeckettStone AG",
+    signature: "Best regards\nThe CV Sense Team",
     autoReply: false,
     ccMyself: true,
   });

@@ -145,8 +145,8 @@ function buildIntroData(props: PrintPageProps): IntroPageProps {
           website: "beckettstone.ch",
         }
       : {
-          label: "Beckett Stone",
-          name: "Beckett Stone",
+          label: "CV Sense",
+          name: "CV Sense",
           email: "info@beckettstone.ch",
           phone: "+41 76 801 83 76",
           website: "beckettstone.ch",

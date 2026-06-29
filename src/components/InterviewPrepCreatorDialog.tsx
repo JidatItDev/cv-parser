@@ -1130,7 +1130,7 @@ function PreviewPage1V3({
       {/* Footer */}
       <div className="mt-auto pt-3 border-t text-[7px] text-muted-foreground flex justify-between">
         <span>{isEnglish ? "Page 1 of 2" : "Seite 1 von 2"}</span>
-        <span>Beckett Stone</span>
+        <span>CV Sense</span>
       </div>
     </Card>
   );

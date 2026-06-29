@@ -1,17 +1,5 @@
 // ============================================================
-// DEMO MODE — Mock Supabase client
-// ------------------------------------------------------------
-// This is a drop-in replacement for the real Supabase client.
-// There is NO backend. All data is stored in localStorage and
-// seeded from ./demoData. It implements the subset of the
-// supabase-js API the app actually uses:
-//   - from(table) query builder (select/insert/update/delete/
-//     upsert + filters + order/limit/range/single/count + joins)
-//   - auth (role-based demo login, session persistence)
-//   - functions.invoke (canned AI responses)
-//   - storage (in-memory object URLs)
-//   - rpc (computed demo responses)
-//   - channels (no-op realtime)
+// CV Sense — Demo client (replaces Supabase; localStorage + JSON)
 // ============================================================
 
 import { buildSeedDatabase, DEMO_USERS, type DemoDatabase, type DemoUser } from "./demoData";

@@ -143,7 +143,7 @@ export function JobExposeCreatorDialog({
       preparedBy: "",
       preparedByEmail: "",
       preparedByPhone: "",
-      companyName: "Beckett Stone",
+      companyName: "CV Sense",
       companyEmail: "info@beckettstone.ch",
       companyPhone: "+41 76 801 83 70",
       companyWebsite: "beckettstone.ch",
@@ -186,7 +186,7 @@ export function JobExposeCreatorDialog({
         phone: string;
         website: string;
       } = {
-        name: "Beckett Stone",
+        name: "CV Sense",
         email: "info@beckettstone.ch",
         phone: "+41 76 801 83 70",
         website: "beckettstone.ch",

@@ -3,7 +3,7 @@
 ## Doppelklick-Bearbeitung für „Werte" in den Insight Notes
 
 ### Problem
-In der Kandidatenansicht (`CandidateInsights.tsx`) sind die Insight Notes selbst bereits per Doppelklick editierbar. Die direkt darunter angezeigten **Werte** (`candidate_values`, „Werte: X, Y, Z") können aktuell **nicht manuell bearbeitet** werden — sie werden nur automatisch per KI gefüllt. Wenn alle Werte und Notes leer sind, wird die „Beckett Stone Insights"-Sektion im CV bereits korrekt ausgeblendet.
+In der Kandidatenansicht (`CandidateInsights.tsx`) sind die Insight Notes selbst bereits per Doppelklick editierbar. Die direkt darunter angezeigten **Werte** (`candidate_values`, „Werte: X, Y, Z") können aktuell **nicht manuell bearbeitet** werden — sie werden nur automatisch per KI gefüllt. Wenn alle Werte und Notes leer sind, wird die „CV Sense Insights"-Sektion im CV bereits korrekt ausgeblendet.
 
 ### Lösung
 
@@ -20,7 +20,7 @@ In der Kandidatenansicht (`CandidateInsights.tsx`) sind die Insight Notes selbst
 4. **Cleanup beim Speichern**: Leere Strings rausfiltern, trim(), Duplikate vermeiden.
 
 ### CV Creator – keine Änderung nötig
-Die Logik in `src/components/cv-template/main-cv.tsx` (Zeile 672–738) blendet die Beckett Stone Insights Sektion bereits korrekt aus, wenn **sowohl** `insights_notes` **als auch** `candidate_values` leer sind:
+Die Logik in `src/components/cv-template/main-cv.tsx` (Zeile 672–738) blendet die CV Sense Insights Sektion bereits korrekt aus, wenn **sowohl** `insights_notes` **als auch** `candidate_values` leer sind:
 
 ```text
 if (!hasInsightNotes && !hasValues) return null;
@@ -37,5 +37,5 @@ Wenn der User die Werte und die Notes löscht, verschwindet die Sektion automati
 ### Erwartetes Ergebnis
 - Doppelklick auf „Werte: …" → Inline-Editor mit kommagetrennter Eingabe
 - Speichern persistiert in `candidates.candidate_values`
-- Alle Werte gelöscht + Notes leer → „Beckett Stone Insights"-Block erscheint nicht mehr im generierten CV
+- Alle Werte gelöscht + Notes leer → „CV Sense Insights"-Block erscheint nicht mehr im generierten CV
 

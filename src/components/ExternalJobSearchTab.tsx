@@ -264,7 +264,7 @@ export function ExternalJobSearchTab({ candidate }: ExternalJobSearchTabProps) {
     }
 
     if (!job.job_id) {
-      toast({ title: "Job nicht im CRM gefunden", variant: "destructive" });
+      toast({ title: "Job nicht in CV Sense gefunden", variant: "destructive" });
       return;
     }
 
@@ -521,7 +521,7 @@ export function ExternalJobSearchTab({ candidate }: ExternalJobSearchTabProps) {
               {scrapeStats.existing > 0 && (
                 <Badge variant="outline" className="text-xs">
                   <CheckCircle2 className="h-3 w-3 mr-1" />
-              {scrapeStats.existing} bereits im CRM
+              {scrapeStats.existing} bereits in CV Sense
                 </Badge>
               )}
               {scrapeStats.filtered > 0 && (
@@ -606,7 +606,7 @@ export function ExternalJobSearchTab({ candidate }: ExternalJobSearchTabProps) {
                         {!isAssigned && inCRM && (
                           <Badge variant="outline" className="text-blue-600">
                             <Database className="h-3 w-3 mr-1" />
-                            Bereits im CRM
+                            Bereits in CV Sense
                           </Badge>
                         )}
                         {isImported && !isAssigned && !inCRM && (

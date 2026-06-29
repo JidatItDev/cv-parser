@@ -1,8 +1,8 @@
 {
   "auth": {
-    "title": "Sistema di Recruiting",
-    "loginSubtitle": "Accedi al tuo account",
-    "signupSubtitle": "Crea il tuo account con il tuo invito",
+    "title": "CV Sense",
+    "loginSubtitle": "Accedi a CV Sense",
+    "signupSubtitle": "Crea il tuo account CV Sense con il tuo invito",
     "email": "E-mail",
     "password": "Password",
     "fullName": "Nome completo",
@@ -779,7 +779,7 @@
     "deleted": "Stato eliminato",
     "deletedDesc": "Lo stato è stato rimosso.",
     "updated": "Stato aggiornato",
-    "updatedDesc": "Lo stato è stato rinominato e aggiornato in tutto il CRM.",
+    "updatedDesc": "Lo stato è stato rinominato e aggiornato in CV Sense.",
     "reordered": "Ordine aggiornato"
   },
   "cvConfigurator": {

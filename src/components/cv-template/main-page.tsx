@@ -12,7 +12,7 @@ interface MainPageProps {
 
 const MainPage: React.FC<MainPageProps> = ({ candidate, forPrint = false }) => {
   const [companyData, setCompanyData] = useState({
-    name: "Beckett Stone",
+    name: "CV Sense",
     email: "info@beckettstone.ch",
     phone: "+41 78 801 83 04",
     website: "beckettstone.ch",
@@ -179,7 +179,7 @@ const MainPage: React.FC<MainPageProps> = ({ candidate, forPrint = false }) => {
       <div className="absolute right-[47px] -translate-y-[449px] z-10">
         <img
           src={CompanyName}
-          alt="Beckett Stone"
+          alt="CV Sense"
           className="h-[368px] w-auto object-contain"
         />
       </div>

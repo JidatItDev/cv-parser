@@ -72,7 +72,7 @@ export function UserKPIs({ userKPIs }: UserKPIsProps) {
     <Card>
       <CardHeader>
         <CardTitle>Nutzer KPIs</CardTitle>
-        <CardDescription>Leistungskennzahlen und Aktivitäten der einzelnen CRM-Nutzer</CardDescription>
+        <CardDescription>Leistungskennzahlen und Aktivitäten der einzelnen CV Sense-Nutzer</CardDescription>
       </CardHeader>
       <CardContent>
         <Table>
